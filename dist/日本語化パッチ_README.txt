@@ -9,7 +9,7 @@
   ゲーム本体のファイル（データベース等）は一切書き換えません。翻訳文も同梱していません。
 
 ■ 対応
-  GOG 版 Windows（Unity 2017.4 / 32bit）で動作確認。Steam 版も同じ構成なら動く見込みです。
+  PC 版「Vambrace: Cold Soul」（GOG 版、Unity 2017.4 / 32bit）で動作確認しています。
 
 ■ インストール
   1. この zip の中身（BepInEx フォルダ、winhttp.dll、doorstop_config.ini など）を

@@ -1,6 +1,6 @@
 # Vambrace: Cold Soul 非公式日本語化パッチ（日本語フォント変更）
 
-Vambrace: Cold Soul のデータには公式の日本語訳が入っていますが、Options の Language に「日本語」が出てこないため選べません。
+PC 版「Vambrace: Cold Soul」（GOG 版）のデータには公式の日本語訳が入っていますが、Options の Language に「日本語」が出てこないため選べません。
 このパッチ（BepInEx 5 プラグイン）は次のことを行います。
 
 - Language の選択肢に「日本語」を追加し、ゲーム内蔵の公式日本語訳を表示できるようにする

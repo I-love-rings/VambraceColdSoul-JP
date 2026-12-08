@@ -1,4 +1,4 @@
-Vambrace: Cold Soul（Windows版）の非公式日本語化パッチ（日本語フォント変更）です。
+PC 版「Vambrace: Cold Soul」（GOG 版）の非公式日本語化パッチ（日本語フォント変更）です。
 ゲームに内蔵されている公式日本語訳を Language で選べるようにし、BIZ UDPGothic で表示します。
 
 ## 使い方
